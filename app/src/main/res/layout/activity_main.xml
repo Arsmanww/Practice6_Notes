@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="60dp"
+    android:paddingBottom="25dp"
+    android:background="@color/black"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="12dp">
+
+        <Button
+            android:id="@+id/btn_decrease_size"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:onClick="decreaseTextSize"
+            android:text="А-"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600" />
+
+        <Button
+            android:id="@+id/btn_increase_size"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:onClick="increaseTextSize"
+            android:text="А+"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600" />
+        <Button
+            android:id="@+id/bold_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:onClick="bold_button_onClick"
+            android:text="Ж"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600" />
+
+        <Button
+            android:id="@+id/italic_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:onClick="italic_button_onClick"
+            android:text="K"
+            android:textColor="#000000"
+            android:textStyle="italic"
+            android:backgroundTint="#FFD600" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/note_editor"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:background="#1E1E1E"
+        android:textColor="#FFD600"
+        android:gravity="top|start"
+        android:inputType="textMultiLine"
+        android:textSize="18sp" />
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:onClick="saveNote"
+            android:text="Сохранить"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600" />
+
+        <Button
+            android:id="@+id/btn_load"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:onClick="loadNote"
+            android:text="Загрузить"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600" />
+    </LinearLayout>
+</LinearLayout>
